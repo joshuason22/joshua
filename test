@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goods Bakery | IP Fashion Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .editorial-font { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <div class="bg-black text-white text-xs text-center py-2 tracking-widest">
+        GRAND OPENING: YOUR FAVORITE IP MEETS PREMIUM FASHION
+    </div>
+
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-8">
+                    <a href="#" class="text-2xl font-bold tracking-tighter">GOODS BAKERY<span class="text-blue-600">.</span></a>
+                    <div class="hidden md:flex space-x-8 ml-10">
+                        <a href="#" class="text-sm font-medium text-gray-900 border-b-2 border-black pb-1">NEW ARRIVALS</a>
+                        <a href="#" class="text-sm font-medium text-gray-500 hover:text-gray-900">IP STUDIO</a>
+                        <a href="#" class="text-sm font-medium text-gray-500 hover:text-gray-900">APPAREL</a>
+                        <a href="#" class="text-sm font-medium text-gray-500 hover:text-gray-900">BRANDS</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-gray-900"><i class="fas fa-search"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gray-900"><i class="far fa-user"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gray-900"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-bg h-[80vh] flex items-center justify-center text-center">
+        <div class="px-4">
+            <h2 class="text-sm font-bold text-white tracking-[0.3em] mb-4">2026 S/S EXCLUSIVE COLLAB</h2>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 editorial-font">Wear Your Story.</h1>
+            <p class="text-lg text-gray-200 mb-8 max-w-2xl mx-auto font-light">
+                단순한 굿즈를 넘어, 당신의 취향을 스타일링합니다.<br>크리에이터의 세계관이 담긴 한정판 패션 컬렉션을 만나보세요.
+            </p>
+            <a href="#" class="inline-block bg-white text-black px-8 py-4 text-sm font-bold tracking-widest hover:bg-black hover:text-white transition duration-300">
+                SHOP THE DROP
+            </a>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="flex justify-between items-end mb-10">
+            <div>
+                <h2 class="text-3xl font-bold mb-2">Featured IP Studios</h2>
+                <p class="text-gray-500">지금 가장 주목받는 크리에이터의 패션 세계관</p>
+            </div>
+            <a href="#" class="text-sm font-bold border-b border-black pb-1">View All Studios</a>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden h-96 mb-4">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IP 1" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-xs font-bold bg-blue-600 px-2 py-1 mb-2 inline-block">NEW IP</span>
+                        <h3 class="text-2xl font-bold editorial-font">Urban Archive</h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gray-300 overflow-hidden"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="object-cover w-full h-full"></div>
+                    <p class="text-sm font-bold">@creator_jane <span class="text-gray-400 font-normal">| 12 Items</span></p>
+                </div>
+            </div>
+            
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden h-96 mb-4">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IP 2" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-2xl font-bold editorial-font">Midnight Blue</h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gray-300 overflow-hidden"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="object-cover w-full h-full"></div>
+                    <p class="text-sm font-bold">@studio_mark <span class="text-gray-400 font-normal">| 8 Items</span></p>
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden h-96 mb-4">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IP 3" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-xs font-bold bg-red-600 px-2 py-1 mb-2 inline-block">RESTOCK</span>
+                        <h3 class="text-2xl font-bold editorial-font">Graphic Youth</h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gray-300 overflow-hidden"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="object-cover w-full h-full"></div>
+                    <p class="text-sm font-bold">@art_collective <span class="text-gray-400 font-normal">| 24 Items</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 py-16 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <span class="text-xs font-bold tracking-widest text-gray-500 mb-2 block">CURATED BRANDS</span>
+                <h2 class="text-3xl font-bold mb-4">Premium Life & Fashion</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    IP 콜라보 의류와 완벽한 매칭을 이루는 프리미엄 브랜드 아이템을 큐레이션합니다.<br>
+                    엄선된 입점 브랜드 라인업으로 머리부터 발끝까지 완벽한 스타일링을 완성하세요.
+                </p>
+                <a href="#" class="text-sm font-bold border-b border-black pb-1">Shop Brand Selection</a>
+            </div>
+            <div class="md:w-5/12 grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover">
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-2">Trending Now</h2>
+            <p class="text-gray-500">가장 사랑받는 IP 패션 아이템</p>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
+            <div class="group">
+                <div class="relative w-full h-[400px] mb-4 overflow-hidden bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="object-cover w-full h-full group-hover:opacity-75 transition">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs text-gray-500 mb-1">Urban Archive</p>
+                        <h3 class="text-sm font-bold text-gray-900">오버핏 시그니처 후디</h3>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">₩59,000</p>
+                </div>
+            </div>
+            
+            <div class="group">
+                <div class="relative w-full h-[400px] mb-4 overflow-hidden bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="object-cover w-full h-full group-hover:opacity-75 transition">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs text-gray-500 mb-1">Graphic Youth</p>
+                        <h3 class="text-sm font-bold text-gray-900">빈티지 워싱 데님 자켓</h3>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">₩89,000</p>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="relative w-full h-[400px] mb-4 overflow-hidden bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="object-cover w-full h-full group-hover:opacity-75 transition">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs text-gray-500 mb-1">Midnight Blue</p>
+                        <h3 class="text-sm font-bold text-gray-900">크롭 롱슬리브 티셔츠</h3>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">₩39,000</p>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="relative w-full h-[400px] mb-4 overflow-hidden bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="object-cover w-full h-full group-hover:opacity-75 transition">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs text-gray-500 mb-1">Brand Selection</p>
+                        <h3 class="text-sm font-bold text-gray-900">에센셜 볼캡</h3>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">₩32,000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4 tracking-tighter">GOODS BAKERY<span class="text-blue-600">.</span></h3>
+                <p class="text-gray-400 text-sm">IP Collaboration Fashion Platform</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Support</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white">Shipping</a></li>
+                    <li><a href="#" class="hover:text-white">Returns</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Company</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white">About Us</a></li>
+                    <li><a href="#" class="hover:text-white text-blue-400">Careers</a></li>
+                    <li><a href="#" class="hover:text-white">Terms</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Email address" class="bg-gray-800 text-white px-4 py-2 w-full text-sm outline-none">
+                    <button class="bg-white text-black px-4 py-2 text-sm font-bold">JOIN</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
